@@ -1,0 +1,97 @@
+body {
+  font-family: sans-serif;
+  margin: 20px;
+  color: #333;
+}
+
+h1 {
+  font-size: 22px;
+  margin-bottom: 15px;
+}
+
+.tabs {
+  margin-bottom: 20px;
+}
+
+.tabs button {
+  margin-right: 8px;
+  padding: 6px 14px;
+  border: 1px solid #ccc;
+  background: #f5f5f5;
+  cursor: pointer;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.tabs button.active {
+  background: #333;
+  color: white;
+  border-color: #333;
+}
+
+.main {
+  display: flex;
+  gap: 20px;
+}
+
+.list-block {
+  width: 260px;
+  border: 1px solid #ccc;
+  padding: 10px;
+  background: #fff;
+}
+
+.list-block ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.list-block li {
+  padding: 8px 10px;
+  border-bottom: 1px solid #eee;
+  cursor: pointer;
+}
+
+.list-block li:hover {
+  background: #f9f9f9;
+}
+
+.list-block li.active {
+  background: #e2e8f0;
+  font-weight: bold;
+}
+
+.details-block {
+  flex: 1;
+  border: 1px solid #ccc;
+  padding: 20px;
+  background: #fff;
+}
+
+.details-block img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 10px;
+}
+
+.task2-block {
+  border: 1px solid #ccc;
+  padding: 20px;
+  background: #fff;
+  max-width: 600px;
+}
+
+.widget {
+  margin-bottom: 15px;
+  padding: 10px;
+  border: 1px solid #ddd;
+  background: #fafafa;
+}
+
+.widget h3 {
+  margin: 0 0 8px 0;
+  font-size: 15px;
+}
